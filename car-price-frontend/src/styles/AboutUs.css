@@ -1,0 +1,68 @@
+/* Navbar styling (reuse your existing navbar CSS) */
+/* .navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #1e293b;
+  color: white;
+  padding: 10px 20px;
+}
+
+.nav-title {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.nav-items {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.nav-item {
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.nav-item:hover {
+  color: #fbbf24;
+} */
+
+/* About Us content styling */
+.aboutus-container {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 20px;
+  text-align: left;
+}
+
+.aboutus-container h1 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+.aboutus-container p {
+  font-size: 1.1rem;
+  margin-bottom: 15px;
+  line-height: 1.6;
+}
+
+.aboutus-container ul {
+  margin-left: 20px;
+  margin-bottom: 20px;
+}
+
+.aboutus-container li {
+  margin-bottom: 10px;
+}
+
+/* Footer styling */
+.footer {
+  background-color: #1e293b;
+  color: white;
+  text-align: center;
+  padding: 15px 0;
+  position: relative;
+  bottom: 0;
+  width: 100%;
+}

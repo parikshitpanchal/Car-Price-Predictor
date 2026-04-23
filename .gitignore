@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+venv/
+*.pkl
+
+# Django
+db.sqlite3
+staticfiles/
+
+# Node
+node_modules/
+build/
+dist/
+
+# Env files
+.env
+.env.production
+.env.local
+
+# VS Code
+.vscode/
